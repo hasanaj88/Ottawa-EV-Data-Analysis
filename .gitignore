@@ -1,0 +1,31 @@
+# Maven build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Local database configuration and secrets
+database.properties
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/private/
+*.swp
+
+# Operating system and logs
+.DS_Store
+Thumbs.db
+*.log
